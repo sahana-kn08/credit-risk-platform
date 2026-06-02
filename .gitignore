@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Environment Variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# SQLite Database
+credit_risk.db
+
+# Prediction Outputs
+models/predictions.csv
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Large Dataset Files
+data/application_train.csv
+data/application_test.csv
+
+# Python Cache
+src/**/__pycache__/
+
+# PPT Temporary Files
+~$*.pptx
